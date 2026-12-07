@@ -6,5 +6,5 @@ Projet d'apprentissage Git pour le cours DevOps.
 - Fonction de salutation
 - Fonction d'addition
 
-## Auteur : Votre Nom
+## Auteur : Jihane Diouri
 # Correctif v2.0.1
